@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>奄美観光情報ナビ(仮)</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        nav { background: #eee; padding: 10px; margin-bottom: 20px; }
+        section { margin-bottom: 30px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+        img { max-width: 100%; height: auto; display: block; margin-bottom: 10px; }
+        .map-link { display: inline-block; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>奄美観光情報ナビ(仮)</h1>
+        <nav>
+            <a href="#top">ホーム</a> | 
+            <a href="#list">観光スポット一覧</a> | 
+            <a href="#detail">詳細ページ（例）</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section>
+            <h2>奄美の概要</h2>
+            <p>奄美群島の自然・文化・グルメ情報をお届けします。</p>
+        </section>
+
+        <section id="list">
+            <h2>観光スポット一覧</h2>
+            <ul>
+                <li>自然：マングローブカヌー <button onclick="alert('お気に入りに追加しました！')">お気に入り</button></li>
+                <li>文化：大島紬体験 <button onclick="alert('お気に入りに追加しました！')">お気に入り</button></li>
+                <li>グルメ：鶏飯（けいはん） <button onclick="alert('お気に入りに追加しました！')">お気に入り</button></li>
+            </ul>
+        </section>
+
+        <section id="detail">
+            <h2>スポット詳細：マングローブカヌー</h2>
+            
+            <img src="pixta_93903990_M-min-1536x1024.jpg" alt="マングローブカヌーの風景" width="500">
+            
+            <p><strong>説明：</strong>原生林をカヌーで進む体験です。</p>
+            <p><strong>所在地：</strong>奄美市住用町</p>
+            
+            <a href="https://www.google.com/maps/place/〒894-1201+鹿児島県奄美市住用町石原４７８" target="_blank" class="map-link">
+                地図で見る（Googleマップ）
+            </a>
+        </section>
+    </main>
+
+</body>
+</html>
